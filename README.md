@@ -91,3 +91,14 @@ Completed – Python-based data analysis and visualization.
 
 Manpreet Kaur  
 B.Tech Computer Science and Engineering
+### Customer Segmentation
+![Customer Segmentation](reports/customer_segmentation.png)
+
+### Top 10 Products
+![Top 10 Products](reports/top_10_products.png)
+
+### Department Performance
+![Department Performance](reports/department_performance.png)
+
+### Market Basket Analysis
+![Market Basket Analysis](reports/market_basket_pairs.png)
