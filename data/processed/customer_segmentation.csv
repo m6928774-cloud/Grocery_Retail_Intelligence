@@ -1,0 +1,5 @@
+customer_segment,customer_count,customer_percentage
+1-5 orders,43576,21.13
+6-10 orders,60937,29.55
+11-20 orders,50965,24.72
+More than 20 orders,50731,24.6
